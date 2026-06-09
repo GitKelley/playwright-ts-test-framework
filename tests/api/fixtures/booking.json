@@ -1,0 +1,11 @@
+{
+  "firstname": "Ada",
+  "lastname": "Lovelace",
+  "totalprice": 275,
+  "depositpaid": true,
+  "bookingdates": {
+    "checkin": "2025-03-10",
+    "checkout": "2025-03-14"
+  },
+  "additionalneeds": "Late checkout"
+}

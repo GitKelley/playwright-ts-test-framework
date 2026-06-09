@@ -1,0 +1,40 @@
+{
+  "name": "playwright-ts-test-framework",
+  "version": "1.0.0",
+  "description": "A portfolio SDET framework: Playwright + TypeScript for API and UI test automation against public demo services. Demonstrates page-object model, typed API clients, token auth, fixtures, retries, and CI.",
+  "type": "module",
+  "scripts": {
+    "test": "playwright test",
+    "test:api": "playwright test tests/api",
+    "test:ui": "playwright test tests/ui",
+    "test:headed": "playwright test --headed",
+    "test:ui-mode": "playwright test --ui",
+    "report": "playwright show-report",
+    "lint": "eslint . --ext .ts",
+    "typecheck": "tsc --noEmit",
+    "audit:api": "tsx scripts/api-status-audit.ts"
+  },
+  "keywords": [
+    "playwright",
+    "typescript",
+    "sdet",
+    "test-automation",
+    "api-testing",
+    "page-object-model",
+    "e2e"
+  ],
+  "author": "John C. Kelley",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.7"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "@types/node": "^22.10.0",
+    "@typescript-eslint/eslint-plugin": "^8.18.0",
+    "@typescript-eslint/parser": "^8.18.0",
+    "eslint": "^9.17.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  }
+}
